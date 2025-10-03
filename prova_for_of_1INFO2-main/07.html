@@ -1,0 +1,18 @@
+<script>
+    /*
+    Calculadora de Juros
+Você tem um array com os valores de contas não pagas: [50.00, 15.50, 120.00, 80].
+Pergunte ao usuário quanto será o Juro aplicado nos valores que estão no Array. Considere que será a mesma taxa de juro para todos. 
+Usando for...of, calcule o custo total de todas as contas já com o juro aplicado.
+Apresente para o usuário qual será o valor final da compra.
+    */
+   let Juros=[50.00, 15.50, 120.00, 80];
+   let pergunta=parseFloat(prompt("informe os juros em %"));
+   let fator= 1+(pergunta/100);
+   let total=0;
+   for(let juro of Juros){
+    let valorFinal=juro*fator;
+    total=total+valorFinal;
+   }
+console.log(total);
+</script>
